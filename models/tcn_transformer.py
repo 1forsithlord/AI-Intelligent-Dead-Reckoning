@@ -77,5 +77,7 @@ class TCN_Transformer(nn.Module):
         x = self.tcn(x.transpose(1, 2)).transpose(1, 2)    # (B, 50, 64)
         x = self.pos(x)
         T = x.size(1)
-        x = self.encoder(x, mask=self.causal_mask[:T, :T])
+        # Pass explicit mask, but explicitly set is_causal=False. This skips the
+        # data-dependent _detect_is_causal_mask check during torch.export tracing.
+        x = self.encoder(x, mask=self.causal_mask[:T, :T], is_causal=False)
         return self.head(x[:, -1])                         # (B, 3)

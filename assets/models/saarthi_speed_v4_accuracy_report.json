@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "seed": 0,
+  "num_samples": 1,
+  "rtol": 0.0001,
+  "atol": 0.0001,
+  "compare_mode": "raw",
+  "has_quantized_outputs": false,
+  "inputs_source": "seeded_random",
+  "onnx_input_names": [
+    "imu_window"
+  ],
+  "onnx_output_names": [
+    "velocity_heading"
+  ],
+  "compared_output_names": [
+    "velocity_heading"
+  ],
+  "skipped_output_names": [],
+  "skipped_output_reasons": {},
+  "tflite_path": "assets/models/saarthi_speed_v4_float32.tflite",
+  "metric_thresholds": {
+    "max_abs": 0.05,
+    "mean_abs": 0.005,
+    "rmse": 0.006,
+    "cosine_similarity": 0.999
+  },
+  "overall_metrics": {
+    "max_abs": 1.4659356474876404,
+    "ref_max_abs": 1.3544676303863525,
+    "ref_rms": 0.828235961919359,
+    "mean_abs": 0.6589615146319071,
+    "rmse": 0.8945307986162788,
+    "cosine_similarity": -0.1830561988418854
+  },
+  "metric_threshold_judgement": {
+    "pass": false,
+    "checks": {
+      "max_abs": false,
+      "mean_abs": false,
+      "rmse": false,
+      "cosine_similarity": false
+    },
+    "effective_thresholds": {
+      "max_abs": 0.05,
+      "mean_abs": 0.005,
+      "rmse": 0.006,
+      "cosine_similarity": 0.999
+    },
+    "cosine_similarity_bypassed_for_low_energy": false
+  },
+  "allclose_summary": {
+    "matched": 0,
+    "total": 1,
+    "pass": false
+  },
+  "layout_alignment_summary": {
+    "identity": 1,
+    "transpose": 0,
+    "reshape": 0
+  },
+  "evaluation_pass": false,
+  "per_output_metrics": {
+    "velocity_heading": {
+      "tflite_output_name": "velocity_heading",
+      "status": "compared",
+      "reason": "",
+      "allclose": {
+        "matched": 0,
+        "total": 1,
+        "pass": false
+      },
+      "metric_threshold_judgement": {
+        "pass": false,
+        "checks": {
+          "max_abs": false,
+          "mean_abs": false,
+          "rmse": false,
+          "cosine_similarity": false
+        },
+        "effective_thresholds": {
+          "max_abs": 0.05,
+          "mean_abs": 0.005,
+          "rmse": 0.006,
+          "cosine_similarity": 0.999
+        },
+        "cosine_similarity_bypassed_for_low_energy": false
+      },
+      "layout_alignment": {
+        "identity": 1,
+        "transpose": 0,
+        "reshape": 0,
+        "permutation_counts": {}
+      },
+      "max_abs": 1.4659356474876404,
+      "ref_max_abs": 1.3544676303863525,
+      "ref_rms": 0.828235961919359,
+      "mean_abs": 0.6589615146319071,
+      "rmse": 0.8945307986162788,
+      "cosine_similarity": -0.1830561988418854
+    }
+  }
+}

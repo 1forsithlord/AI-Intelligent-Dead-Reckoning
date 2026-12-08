@@ -7,3 +7,4 @@ __pycache__/
 assets/models/*.tflite
 assets/models/*.onnx
 .DS_Store
+.venv-tflite/

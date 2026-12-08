@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>SAARTHI · Intelligent Dead Reckoning</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
+</head>
+<body data-source="ai" class="min-h-screen bg-black text-white antialiased">
+  <div class="mx-auto flex max-w-[1600px] flex-col gap-4 p-4">
+
+    <header class="glass flex flex-wrap items-center justify-between gap-3 px-5 py-3">
+      <div class="flex items-center gap-3">
+        <div class="logo-mark" aria-hidden="true">▲</div>
+        <div>
+          <h1 class="text-xl font-extrabold tracking-[0.25em]">SAARTHI</h1>
+          <p class="text-xs text-slate-400">AI-Enhanced Intelligent Dead Reckoning</p>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <span id="modelBadge" class="chip">Loading model…</span>
+        <button id="liveBtn" type="button" class="chip chip-live">Go Live (Real Sensors)</button>
+        <button id="toggleBtn" type="button" class="chip chip-btn">Simulate GNSS Drop</button>
+        <span id="gnssBadge" class="badge badge-ok" role="status">GNSS: LOCKED</span>
+      </div>
+    </header>
+
+    <main class="grid gap-4 lg:grid-cols-[360px_1fr]">
+      <aside class="flex min-w-0 flex-col gap-4">
+        <section class="glass p-4 text-center">
+          <div class="flex items-center justify-between">
+            <h2 class="label">Speed</h2>
+            <span id="speedSource" class="source">AI</span>
+          </div>
+          <svg viewBox="0 0 200 172" class="mx-auto w-full max-w-[290px]" aria-hidden="true">
+            <path class="gauge-rim" d="M 33.6 166.4 A 94 94 0 1 1 166.4 166.4"/>
+            <path class="gauge-ticks" d="M 40.7 159.3 A 84 84 0 1 1 159.3 159.3" pathLength="280"/>
+            <path class="gauge-track" d="M 49.1 150.9 A 72 72 0 1 1 150.9 150.9"/>
+            <path id="speedArc" class="gauge-value" d="M 49.1 150.9 A 72 72 0 1 1 150.9 150.9" pathLength="100"/>
+            <text id="speedValue" x="100" y="112" class="gauge-number">--</text>
+            <text x="100" y="132" class="gauge-unit">KM/H</text>
+            <text x="52" y="168" class="gauge-scale">0</text>
+            <text x="148" y="168" class="gauge-scale">140</text>
+          </svg>
+        </section>
+
+        <section class="glass p-4 text-center">
+          <h2 class="label text-left">Heading</h2>
+          <svg viewBox="0 0 200 200" class="mx-auto w-full max-w-[230px]" aria-hidden="true">
+            <circle cx="100" cy="100" r="96" class="compass-ring"/>
+            <circle cx="100" cy="100" r="89" class="compass-ticks" pathLength="360"/>
+            <circle cx="100" cy="100" r="52" class="compass-ring"/>
+            <g class="compass-cardinals">
+              <text x="100" y="31" class="north">N</text><text x="174" y="104.5">E</text>
+              <text x="100" y="178">S</text><text x="26" y="104.5">W</text>
+            </g>
+            <g id="needle">
+              <polygon points="100,34 106,50 100,47 94,50" class="needle-tip"/>
+              <polygon points="99,152 101,152 101,166 99,166" class="needle-tail"/>
+            </g>
+            <text id="headingValue" x="100" y="108" class="compass-number">--</text>
+            <text id="headingDir" x="100" y="127" class="gauge-unit">---</text>
+          </svg>
+        </section>
+
+        <section class="glass flex min-h-[200px] flex-1 flex-col p-4">
+          <h2 class="label mb-2">System Log</h2>
+          <ul id="log" class="log" aria-live="polite"></ul>
+        </section>
+      </aside>
+
+      <section class="glass relative min-h-[420px] overflow-hidden lg:min-h-[640px]">
+        <div id="map" class="absolute inset-0"></div>
+        <div class="glass-strong pointer-events-none absolute left-3 top-3 z-10 space-y-1 px-3 py-2 text-xs">
+          <div><span class="dot dot-truth"></span>GNSS track</div>
+          <div><span class="dot dot-ai"></span>AI dead reckoning</div>
+          <div class="pt-1 font-mono text-slate-300">Drift: <span id="drift">0.0 m</span></div>
+        </div>
+      </section>
+    </main>
+
+    <section class="glass p-4">
+      <div class="mb-2 flex flex-wrap items-baseline justify-between gap-2">
+        <h2 class="label">Position: distance from start (last 60 s)</h2>
+        <span class="text-xs text-slate-400">Truth line breaks while GNSS is lost</span>
+      </div>
+      <div class="relative h-64"><canvas id="chart"></canvas></div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

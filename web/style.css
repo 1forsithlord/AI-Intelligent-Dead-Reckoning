@@ -1,0 +1,84 @@
+:root {
+  --truth: #00f3ff;
+  --ai: #ff9900;
+  --ok: #00f3ff;
+  --lost: #ff3b4e;
+  --muted: #8a8a8a;
+  --line: rgba(255,255,255,.1);
+}
+
+body { font-family: Inter, system-ui, sans-serif; background: #000; color: #fff; }
+
+.glass, .glass-strong {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+.glass { background: rgba(20,20,20,.6); box-shadow: inset 0 1px 0 rgba(255,255,255,.04); }
+.glass-strong { background: rgba(10,10,10,.85); }
+
+.logo-mark {
+  display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px;
+  border: 1px solid var(--line); background: #0a0a0a; color: var(--truth);
+}
+.label { font-size: .68rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
+.source { font: 500 .65rem "JetBrains Mono", monospace; letter-spacing: .12em; color: var(--accent); }
+
+.chip, .badge { border-radius: 999px; padding: .4rem .9rem; font-size: .72rem; font-weight: 600; border: 1px solid var(--line); }
+.chip { color: #d4d4d4; }
+.chip-btn:hover { background: rgba(255,255,255,.08); }
+.chip-live { color: #000; background: #fff; border-color: #fff; }
+.chip-live:disabled { color: var(--truth); background: transparent; border-color: rgba(0,243,255,.4); }
+.badge::before { content: "●"; margin-right: .4rem; }
+.badge-ok { color: var(--ok); border-color: rgba(0,243,255,.45); }
+.badge-wait { color: #d4d4d4; }
+.badge-lost { color: var(--lost); border-color: rgba(255,59,78,.55); animation: pulse-ring 1.4s infinite; }
+@keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 rgba(255,59,78,.5); } 100% { box-shadow: 0 0 0 10px rgba(255,59,78,0); } }
+
+/* Gauge accent follows the data source */
+body { --accent: var(--truth); }
+body[data-source="ai"] { --accent: var(--ai); }
+
+.gauge-rim, .gauge-ticks, .gauge-track, .gauge-value { fill: none; }
+.gauge-rim { stroke: rgba(255,255,255,.18); stroke-width: 1; }
+.gauge-ticks { stroke: rgba(255,255,255,.4); stroke-width: 7; stroke-dasharray: 1 9; stroke-dashoffset: .5; }
+.gauge-track { stroke: #1a1a1a; stroke-width: 7; }
+.gauge-value {
+  stroke: var(--accent); stroke-width: 7; stroke-dasharray: 100 100; stroke-dashoffset: 100; opacity: 0;
+  filter: drop-shadow(0 0 5px var(--accent));
+  transition: stroke-dashoffset .15s linear;
+}
+svg text { text-anchor: middle; fill: #fff; font-variant-numeric: tabular-nums; }
+.gauge-number { font-size: 52px; font-weight: 700; font-style: italic; letter-spacing: -.03em; }
+svg .gauge-unit { font-size: 9px; fill: var(--muted); letter-spacing: .3em; }
+svg .gauge-scale { font: 500 8px "JetBrains Mono", monospace; fill: var(--muted); }
+
+.compass-ring { fill: none; stroke: rgba(255,255,255,.14); stroke-width: 1; }
+.compass-ticks { fill: none; stroke: rgba(255,255,255,.38); stroke-width: 6; stroke-dasharray: 1 9; stroke-dashoffset: .5; }
+svg .compass-cardinals text { font-size: 12px; font-weight: 700; fill: var(--muted); }
+svg .compass-cardinals .north { fill: #fff; }
+.compass-number { font-size: 28px; font-weight: 700; font-style: italic; }
+#needle { transform-origin: 100px 100px; transition: transform .12s linear; }
+.needle-tip { fill: var(--accent); filter: drop-shadow(0 0 4px var(--accent)); }
+.needle-tail { fill: #555; }
+
+.log { height: 0; flex: 1 1 0; min-height: 140px; overflow-y: auto; font: 11.5px/1.7 "JetBrains Mono", monospace; color: #d4d4d4; }
+.log time { color: #666; margin-right: .5rem; }
+.log .ok { color: var(--truth); }
+.log .warn { color: var(--ai); }
+.log .error { color: var(--lost); }
+
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: .45rem; }
+.dot-truth { background: var(--truth); }
+.dot-ai { background: var(--ai); }
+
+.vehicle { width: 34px; height: 34px; filter: drop-shadow(0 0 8px var(--truth)); }
+.vehicle path { fill: var(--truth); stroke: #fff; stroke-width: 1.5; }
+.vehicle.lost { filter: drop-shadow(0 0 10px var(--ai)); }
+.vehicle.lost path { fill: var(--ai); }
+
+/* ID selector: beats maplibre-gl.css, which sets position:relative on the container */
+#map { position: absolute; inset: 0; }
+
+@media (prefers-reduced-motion: reduce) { .badge-lost { animation: none; } }

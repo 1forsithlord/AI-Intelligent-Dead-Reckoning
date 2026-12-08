@@ -1,0 +1,3845 @@
+{
+  "schema_version": 1,
+  "summary": {
+    "total_onnx_node_outputs": 165,
+    "direct_count": 152,
+    "rewritten_count": 13,
+    "inferred_count": 0,
+    "missing_count": 0,
+    "rewritten_but_missing_count": 0,
+    "lineage_event_count": 45
+  },
+  "lineage_events": [
+    {
+      "kind": "replace_input",
+      "src_name": "wa/Transpose_output_0",
+      "dst_name": "imu_window",
+      "event_index": 0
+    },
+    {
+      "kind": "prune_unused_tensors",
+      "removed_names": [
+        "imu_window_onnx_ncx_internal",
+        "imu_window_onnx_ncx_internal_perm",
+        "tcn.0.conv1.conv.weight",
+        "tcn.0.conv1.conv.bias",
+        "tcn.0.res.weight",
+        "tcn.0.res.bias",
+        "wa/tcn/tcn.0/norm1/Constant_output_0",
+        "wa/tcn/tcn.0/norm1/Constant_1_output_0",
+        "wa/tcn/tcn.0/norm1/Constant_2_output_0",
+        "tcn.0.conv2.conv.weight",
+        "tcn.0.conv2.conv.bias",
+        "tcn.1.conv1.conv.weight",
+        "tcn.1.conv1.conv.bias",
+        "tcn.1.conv2.conv.weight",
+        "tcn.1.conv2.conv.bias",
+        "tcn.2.conv1.conv.weight",
+        "tcn.2.conv1.conv.bias",
+        "tcn.2.conv2.conv.weight",
+        "tcn.2.conv2.conv.bias",
+        "tcn.3.conv1.conv.weight",
+        "tcn.3.conv1.conv.bias",
+        "tcn.3.conv2.conv.weight",
+        "tcn.3.conv2.conv.bias",
+        "wa/tcn/tcn.0/conv1/Constant_3_output_0",
+        "wa/encoder/layers.0/self_attn/Mod_output_0",
+        "wa/pos/Constant_1_output_0",
+        "wa/Constant_output_0",
+        "wa/Constant_1_output_0",
+        "_v_373",
+        "_v_379",
+        "_v_381",
+        "encoder.layers.0.self_attn.out_proj.weight",
+        "encoder.layers.0.self_attn.out_proj.bias",
+        "_v_383",
+        "encoder.layers.1.self_attn.out_proj.weight",
+        "encoder.layers.1.self_attn.out_proj.bias",
+        "wa/encoder/layers.0/self_attn/Constant_4_output_0",
+        "head.1.weight",
+        "head.1.bias",
+        "wa/Transpose_perm",
+        "wa/Transpose_1_perm",
+        "wa/encoder/layers.0/self_attn/Transpose_perm",
+        "wa/encoder/layers.0/self_attn/Transpose_1_perm",
+        "wa/encoder/layers.0/self_attn/Transpose_2_perm",
+        "wa/encoder/layers.0/self_attn/Transpose_3_perm",
+        "wa/encoder/layers.0/self_attn/Transpose_4_perm",
+        "wa/encoder/layers.0/self_attn/Transpose_5_perm",
+        "wa/encoder/layers.0/self_attn/Transpose_6_perm",
+        "wa/encoder/layers.0/self_attn/Transpose_7_perm",
+        "wa/encoder/layers.1/self_attn/Transpose_perm",
+        "wa/encoder/layers.1/self_attn/Transpose_1_perm",
+        "wa/encoder/layers.1/self_attn/Transpose_2_perm",
+        "wa/encoder/layers.1/self_attn/Transpose_3_perm",
+        "wa/encoder/layers.1/self_attn/Transpose_4_perm",
+        "wa/encoder/layers.1/self_attn/Transpose_5_perm",
+        "wa/encoder/layers.1/self_attn/Transpose_6_perm",
+        "wa/encoder/layers.1/self_attn/Transpose_7_perm",
+        "wa/Transpose_output_0",
+        "wa/Transpose_output_0_perm",
+        "wa/tcn/tcn.0/conv1/conv/Conv_conv1d_filter_2d",
+        "wa/tcn/tcn.0/res/Conv_conv1d_filter_2d",
+        "wa/tcn/tcn.0/conv2/conv/Conv_conv1d_filter_2d",
+        "wa/tcn/tcn.1/conv1/conv/Conv_conv1d_filter_2d",
+        "wa/tcn/tcn.1/conv2/conv/Conv_conv1d_filter_2d",
+        "wa/tcn/tcn.2/conv1/conv/Conv_conv1d_filter_2d",
+        "wa/tcn/tcn.2/conv2/conv/Conv_conv1d_filter_2d",
+        "wa/tcn/tcn.3/conv1/conv/Conv_conv1d_filter_2d",
+        "wa/tcn/tcn.3/conv2/conv/Conv_conv1d_filter_2d",
+        "wa/encoder/layers.0/self_attn/Gather_3_output_0_gather_indices_scalar_1d",
+        "wa/encoder/layers.0/self_attn/Gather_4_output_0_gather_indices_scalar_1d",
+        "wa/encoder/layers.0/self_attn/Gather_5_output_0_gather_indices_scalar_1d",
+        "wa/encoder/layers.1/self_attn/Gather_3_output_0_gather_indices_scalar_1d",
+        "wa/encoder/layers.1/self_attn/Gather_4_output_0_gather_indices_scalar_1d",
+        "wa/encoder/layers.1/self_attn/Gather_5_output_0_gather_indices_scalar_1d",
+        "wa/Gather_output_0_gather_indices_wrapped",
+        "wa/Gather_output_0_gather_indices_scalar_1d"
+      ],
+      "event_index": 1
+    },
+    {
+      "kind": "prune_unused_tensors",
+      "removed_names": [
+        "__nhwc_to_nchw_perm_rank4__"
+      ],
+      "event_index": 2
+    },
+    {
+      "kind": "prune_unused_tensors",
+      "removed_names": [
+        "__nhwc_to_nchw_perm_rank4__"
+      ],
+      "event_index": 3
+    },
+    {
+      "kind": "prune_unused_tensors",
+      "removed_names": [
+        "__nhwc_to_nchw_perm_rank4__"
+      ],
+      "event_index": 4
+    },
+    {
+      "kind": "prune_unused_tensors",
+      "removed_names": [
+        "__nhwc_to_nchw_perm_rank4__"
+      ],
+      "event_index": 5
+    },
+    {
+      "kind": "prune_unused_tensors",
+      "removed_names": [
+        "__nhwc_to_nchw_perm_rank4__"
+      ],
+      "event_index": 6
+    },
+    {
+      "kind": "prune_unused_tensors",
+      "removed_names": [
+        "__nhwc_to_nchw_perm_rank4__"
+      ],
+      "event_index": 7
+    },
+    {
+      "kind": "prune_unused_tensors",
+      "removed_names": [
+        "__nhwc_to_nchw_perm_rank4__"
+      ],
+      "event_index": 8
+    },
+    {
+      "kind": "rename_tensor",
+      "old_name": "wa/tcn/tcn.0/norm1/Add_output_0",
+      "new_name": "wa/tcn/tcn.0/Relu_output_0",
+      "source": "set_operator_outputs",
+      "event_index": 9
+    },
+    {
+      "kind": "fuse_add_activation",
+      "add_op_type": "ADD",
+      "activation_op_type": "RELU",
+      "fused_activation": "RELU",
+      "add_output": "wa/tcn/tcn.0/norm1/Add_output_0",
+      "fused_output": "wa/tcn/tcn.0/Relu_output_0",
+      "event_index": 10
+    },
+    {
+      "kind": "rename_tensor",
+      "old_name": "wa/tcn/tcn.0/norm2/Add_output_0",
+      "new_name": "wa/tcn/tcn.0/Relu_1_output_0",
+      "source": "set_operator_outputs",
+      "event_index": 11
+    },
+    {
+      "kind": "fuse_add_activation",
+      "add_op_type": "ADD",
+      "activation_op_type": "RELU",
+      "fused_activation": "RELU",
+      "add_output": "wa/tcn/tcn.0/norm2/Add_output_0",
+      "fused_output": "wa/tcn/tcn.0/Relu_1_output_0",
+      "event_index": 12
+    },
+    {
+      "kind": "rename_tensor",
+      "old_name": "wa/tcn/tcn.0/Add_output_0",
+      "new_name": "wa/tcn/tcn.0/Relu_2_output_0",
+      "source": "set_operator_outputs",
+      "event_index": 13
+    },
+    {
+      "kind": "fuse_add_activation",
+      "add_op_type": "ADD",
+      "activation_op_type": "RELU",
+      "fused_activation": "RELU",
+      "add_output": "wa/tcn/tcn.0/Add_output_0",
+      "fused_output": "wa/tcn/tcn.0/Relu_2_output_0",
+      "event_index": 14
+    },
+    {
+      "kind": "rename_tensor",
+      "old_name": "wa/tcn/tcn.1/norm1/Add_output_0",
+      "new_name": "wa/tcn/tcn.1/Relu_output_0",
+      "source": "set_operator_outputs",
+      "event_index": 15
+    },
+    {
+      "kind": "fuse_add_activation",
+      "add_op_type": "ADD",
+      "activation_op_type": "RELU",
+      "fused_activation": "RELU",
+      "add_output": "wa/tcn/tcn.1/norm1/Add_output_0",
+      "fused_output": "wa/tcn/tcn.1/Relu_output_0",
+      "event_index": 16
+    },
+    {
+      "kind": "rename_tensor",
+      "old_name": "wa/tcn/tcn.1/norm2/Add_output_0",
+      "new_name": "wa/tcn/tcn.1/Relu_1_output_0",
+      "source": "set_operator_outputs",
+      "event_index": 17
+    },
+    {
+      "kind": "fuse_add_activation",
+      "add_op_type": "ADD",
+      "activation_op_type": "RELU",
+      "fused_activation": "RELU",
+      "add_output": "wa/tcn/tcn.1/norm2/Add_output_0",
+      "fused_output": "wa/tcn/tcn.1/Relu_1_output_0",
+      "event_index": 18
+    },
+    {
+      "kind": "rename_tensor",
+      "old_name": "wa/tcn/tcn.1/Add_output_0",
+      "new_name": "wa/tcn/tcn.1/Relu_2_output_0",
+      "source": "set_operator_outputs",
+      "event_index": 19
+    },
+    {
+      "kind": "fuse_add_activation",
+      "add_op_type": "ADD",
+      "activation_op_type": "RELU",
+      "fused_activation": "RELU",
+      "add_output": "wa/tcn/tcn.1/Add_output_0",
+      "fused_output": "wa/tcn/tcn.1/Relu_2_output_0",
+      "event_index": 20
+    },
+    {
+      "kind": "rename_tensor",
+      "old_name": "wa/tcn/tcn.2/norm1/Add_output_0",
+      "new_name": "wa/tcn/tcn.2/Relu_output_0",
+      "source": "set_operator_outputs",
+      "event_index": 21
+    },
+    {
+      "kind": "fuse_add_activation",
+      "add_op_type": "ADD",
+      "activation_op_type": "RELU",
+      "fused_activation": "RELU",
+      "add_output": "wa/tcn/tcn.2/norm1/Add_output_0",
+      "fused_output": "wa/tcn/tcn.2/Relu_output_0",
+      "event_index": 22
+    },
+    {
+      "kind": "rename_tensor",
+      "old_name": "wa/tcn/tcn.2/norm2/Add_output_0",
+      "new_name": "wa/tcn/tcn.2/Relu_1_output_0",
+      "source": "set_operator_outputs",
+      "event_index": 23
+    },
+    {
+      "kind": "fuse_add_activation",
+      "add_op_type": "ADD",
+      "activation_op_type": "RELU",
+      "fused_activation": "RELU",
+      "add_output": "wa/tcn/tcn.2/norm2/Add_output_0",
+      "fused_output": "wa/tcn/tcn.2/Relu_1_output_0",
+      "event_index": 24
+    },
+    {
+      "kind": "rename_tensor",
+      "old_name": "wa/tcn/tcn.2/Add_output_0",
+      "new_name": "wa/tcn/tcn.2/Relu_2_output_0",
+      "source": "set_operator_outputs",
+      "event_index": 25
+    },
+    {
+      "kind": "fuse_add_activation",
+      "add_op_type": "ADD",
+      "activation_op_type": "RELU",
+      "fused_activation": "RELU",
+      "add_output": "wa/tcn/tcn.2/Add_output_0",
+      "fused_output": "wa/tcn/tcn.2/Relu_2_output_0",
+      "event_index": 26
+    },
+    {
+      "kind": "rename_tensor",
+      "old_name": "wa/tcn/tcn.3/norm1/Add_output_0",
+      "new_name": "wa/tcn/tcn.3/Relu_output_0",
+      "source": "set_operator_outputs",
+      "event_index": 27
+    },
+    {
+      "kind": "fuse_add_activation",
+      "add_op_type": "ADD",
+      "activation_op_type": "RELU",
+      "fused_activation": "RELU",
+      "add_output": "wa/tcn/tcn.3/norm1/Add_output_0",
+      "fused_output": "wa/tcn/tcn.3/Relu_output_0",
+      "event_index": 28
+    },
+    {
+      "kind": "rename_tensor",
+      "old_name": "wa/tcn/tcn.3/norm2/Add_output_0",
+      "new_name": "wa/tcn/tcn.3/Relu_1_output_0",
+      "source": "set_operator_outputs",
+      "event_index": 29
+    },
+    {
+      "kind": "fuse_add_activation",
+      "add_op_type": "ADD",
+      "activation_op_type": "RELU",
+      "fused_activation": "RELU",
+      "add_output": "wa/tcn/tcn.3/norm2/Add_output_0",
+      "fused_output": "wa/tcn/tcn.3/Relu_1_output_0",
+      "event_index": 30
+    },
+    {
+      "kind": "rename_tensor",
+      "old_name": "wa/tcn/tcn.3/Add_output_0",
+      "new_name": "wa/tcn/tcn.3/Relu_2_output_0",
+      "source": "set_operator_outputs",
+      "event_index": 31
+    },
+    {
+      "kind": "fuse_add_activation",
+      "add_op_type": "ADD",
+      "activation_op_type": "RELU",
+      "fused_activation": "RELU",
+      "add_output": "wa/tcn/tcn.3/Add_output_0",
+      "fused_output": "wa/tcn/tcn.3/Relu_2_output_0",
+      "event_index": 32
+    },
+    {
+      "kind": "prune_unused_tensors",
+      "removed_names": [
+        "wa/tcn/tcn.0/norm1/Add_output_0",
+        "wa/tcn/tcn.0/norm2/Add_output_0",
+        "wa/tcn/tcn.0/Add_output_0",
+        "wa/tcn/tcn.1/norm1/Add_output_0",
+        "wa/tcn/tcn.1/norm2/Add_output_0",
+        "wa/tcn/tcn.1/Add_output_0",
+        "wa/tcn/tcn.2/norm1/Add_output_0",
+        "wa/tcn/tcn.2/norm2/Add_output_0",
+        "wa/tcn/tcn.2/Add_output_0",
+        "wa/tcn/tcn.3/norm1/Add_output_0",
+        "wa/tcn/tcn.3/norm2/Add_output_0",
+        "wa/tcn/tcn.3/Add_output_0"
+      ],
+      "event_index": 33
+    },
+    {
+      "kind": "prune_unused_tensors",
+      "removed_names": [
+        "__nhwc_to_nchw_perm_rank4__"
+      ],
+      "event_index": 34
+    },
+    {
+      "kind": "prune_unused_tensors",
+      "removed_names": [
+        "__nhwc_to_nchw_perm_rank4__"
+      ],
+      "event_index": 35
+    },
+    {
+      "kind": "prune_unused_tensors",
+      "removed_names": [
+        "__nhwc_to_nchw_perm_rank4__"
+      ],
+      "event_index": 36
+    },
+    {
+      "kind": "prune_unused_tensors",
+      "removed_names": [
+        "__nhwc_to_nchw_perm_rank4__"
+      ],
+      "event_index": 37
+    },
+    {
+      "kind": "prune_unused_tensors",
+      "removed_names": [
+        "__nhwc_to_nchw_perm_rank4__"
+      ],
+      "event_index": 38
+    },
+    {
+      "kind": "prune_unused_tensors",
+      "removed_names": [
+        "__nhwc_to_nchw_perm_rank4__"
+      ],
+      "event_index": 39
+    },
+    {
+      "kind": "fold_constant_cast",
+      "input_name": "wa/encoder/layers.0/self_attn/Constant_9_output_0",
+      "output_name": "wa/encoder/layers.0/self_attn/Concat_1_output_0_concat_input1_int32",
+      "out_dtype": "INT32",
+      "event_index": 40
+    },
+    {
+      "kind": "fold_constant_cast",
+      "input_name": "wa/encoder/layers.0/self_attn/Unsqueeze_output_0",
+      "output_name": "wa/encoder/layers.0/self_attn/Concat_1_output_0_concat_input2_int32",
+      "out_dtype": "INT32",
+      "event_index": 41
+    },
+    {
+      "kind": "fold_constant_cast",
+      "input_name": "wa/encoder/layers.0/self_attn/Constant_9_output_0",
+      "output_name": "wa/encoder/layers.1/self_attn/Concat_1_output_0_concat_input1_int32",
+      "out_dtype": "INT32",
+      "event_index": 42
+    },
+    {
+      "kind": "fold_constant_cast",
+      "input_name": "wa/encoder/layers.0/self_attn/Unsqueeze_output_0",
+      "output_name": "wa/encoder/layers.1/self_attn/Concat_1_output_0_concat_input2_int32",
+      "out_dtype": "INT32",
+      "event_index": 43
+    },
+    {
+      "kind": "prune_unused_tensors",
+      "removed_names": [
+        "wa/encoder/layers.0/self_attn/Constant_9_output_0",
+        "wa/encoder/layers.0/self_attn/Unsqueeze_output_0"
+      ],
+      "event_index": 44
+    }
+  ],
+  "records": [
+    {
+      "identifier": 1,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/Transpose",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/Transpose_output_0",
+      "resolved_tflite_tensor_name": "imu_window",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": null,
+      "producer_op_type": null,
+      "assume_channel_last_layout": false,
+      "status": "rewritten",
+      "is_rewritten": true,
+      "rewrite_events": [
+        {
+          "event_index": 0,
+          "kind": "replace_input",
+          "from": "wa/Transpose_output_0",
+          "to": "imu_window"
+        }
+      ],
+      "rewrite_name_chain": [
+        "wa/Transpose_output_0",
+        "imu_window"
+      ]
+    },
+    {
+      "identifier": 2,
+      "onnx_op_type": "Conv",
+      "onnx_op_name": "wa/tcn/tcn.0/conv1/conv/Conv",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/conv1/conv/Conv_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/conv1/conv/Conv_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 3,
+      "producer_operator_index": 17,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/conv1/conv/Conv_output_0"
+      ]
+    },
+    {
+      "identifier": 3,
+      "onnx_op_type": "Conv",
+      "onnx_op_name": "wa/tcn/tcn.0/res/Conv",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/res/Conv_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/res/Conv_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 24,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/res/Conv_output_0"
+      ]
+    },
+    {
+      "identifier": 4,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/tcn/tcn.0/norm1/Reshape",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/norm1/Reshape_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/norm1/Reshape_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 28,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/norm1/Reshape_output_0"
+      ]
+    },
+    {
+      "identifier": 5,
+      "onnx_op_type": "Shape",
+      "onnx_op_name": "wa/tcn/tcn.0/norm1/Shape",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/norm1/Shape_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/norm1/Shape_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 29,
+      "producer_op_type": "SHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/norm1/Shape_output_0"
+      ]
+    },
+    {
+      "identifier": 6,
+      "onnx_op_type": "InstanceNormalization",
+      "onnx_op_name": "wa/tcn/tcn.0/norm1/InstanceNormalization",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/norm1/InstanceNormalization_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/norm1/InstanceNormalization_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 39,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/norm1/InstanceNormalization_output_0"
+      ]
+    },
+    {
+      "identifier": 7,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/tcn/tcn.0/norm1/Reshape_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/norm1/Reshape_1_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/norm1/Reshape_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 47,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/norm1/Reshape_1_output_0"
+      ]
+    },
+    {
+      "identifier": 8,
+      "onnx_op_type": "Mul",
+      "onnx_op_name": "wa/tcn/tcn.0/norm1/Mul",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/norm1/Mul_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/norm1/Mul_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 48,
+      "producer_op_type": "MUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/norm1/Mul_output_0"
+      ]
+    },
+    {
+      "identifier": 9,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/tcn/tcn.0/norm1/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/norm1/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/Relu_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 49,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "rewritten",
+      "is_rewritten": true,
+      "rewrite_events": [
+        {
+          "event_index": 9,
+          "kind": "rename_tensor",
+          "from": "wa/tcn/tcn.0/norm1/Add_output_0",
+          "to": "wa/tcn/tcn.0/Relu_output_0"
+        }
+      ],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/norm1/Add_output_0",
+        "wa/tcn/tcn.0/Relu_output_0"
+      ]
+    },
+    {
+      "identifier": 10,
+      "onnx_op_type": "Relu",
+      "onnx_op_name": "wa/tcn/tcn.0/Relu",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/Relu_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/Relu_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 49,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/Relu_output_0"
+      ]
+    },
+    {
+      "identifier": 11,
+      "onnx_op_type": "Conv",
+      "onnx_op_name": "wa/tcn/tcn.0/conv2/conv/Conv",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/conv2/conv/Conv_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/conv2/conv/Conv_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 3,
+      "producer_operator_index": 67,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/conv2/conv/Conv_output_0"
+      ]
+    },
+    {
+      "identifier": 12,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/tcn/tcn.0/norm2/Reshape",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/norm2/Reshape_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/norm2/Reshape_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 71,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/norm2/Reshape_output_0"
+      ]
+    },
+    {
+      "identifier": 13,
+      "onnx_op_type": "Shape",
+      "onnx_op_name": "wa/tcn/tcn.0/norm2/Shape",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/norm2/Shape_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/norm2/Shape_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 72,
+      "producer_op_type": "SHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/norm2/Shape_output_0"
+      ]
+    },
+    {
+      "identifier": 14,
+      "onnx_op_type": "InstanceNormalization",
+      "onnx_op_name": "wa/tcn/tcn.0/norm2/InstanceNormalization",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/norm2/InstanceNormalization_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/norm2/InstanceNormalization_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 82,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/norm2/InstanceNormalization_output_0"
+      ]
+    },
+    {
+      "identifier": 15,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/tcn/tcn.0/norm2/Reshape_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/norm2/Reshape_1_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/norm2/Reshape_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 90,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/norm2/Reshape_1_output_0"
+      ]
+    },
+    {
+      "identifier": 16,
+      "onnx_op_type": "Mul",
+      "onnx_op_name": "wa/tcn/tcn.0/norm2/Mul",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/norm2/Mul_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/norm2/Mul_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 91,
+      "producer_op_type": "MUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/norm2/Mul_output_0"
+      ]
+    },
+    {
+      "identifier": 17,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/tcn/tcn.0/norm2/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/norm2/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/Relu_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 92,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "rewritten",
+      "is_rewritten": true,
+      "rewrite_events": [
+        {
+          "event_index": 11,
+          "kind": "rename_tensor",
+          "from": "wa/tcn/tcn.0/norm2/Add_output_0",
+          "to": "wa/tcn/tcn.0/Relu_1_output_0"
+        }
+      ],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/norm2/Add_output_0",
+        "wa/tcn/tcn.0/Relu_1_output_0"
+      ]
+    },
+    {
+      "identifier": 18,
+      "onnx_op_type": "Relu",
+      "onnx_op_name": "wa/tcn/tcn.0/Relu_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/Relu_1_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/Relu_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 92,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/Relu_1_output_0"
+      ]
+    },
+    {
+      "identifier": 19,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/tcn/tcn.0/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/Relu_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 93,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "rewritten",
+      "is_rewritten": true,
+      "rewrite_events": [
+        {
+          "event_index": 13,
+          "kind": "rename_tensor",
+          "from": "wa/tcn/tcn.0/Add_output_0",
+          "to": "wa/tcn/tcn.0/Relu_2_output_0"
+        }
+      ],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/Add_output_0",
+        "wa/tcn/tcn.0/Relu_2_output_0"
+      ]
+    },
+    {
+      "identifier": 20,
+      "onnx_op_type": "Relu",
+      "onnx_op_name": "wa/tcn/tcn.0/Relu_2",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.0/Relu_2_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.0/Relu_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 93,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.0/Relu_2_output_0"
+      ]
+    },
+    {
+      "identifier": 21,
+      "onnx_op_type": "Conv",
+      "onnx_op_name": "wa/tcn/tcn.1/conv1/conv/Conv",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/conv1/conv/Conv_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/conv1/conv/Conv_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 3,
+      "producer_operator_index": 111,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/conv1/conv/Conv_output_0"
+      ]
+    },
+    {
+      "identifier": 22,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/tcn/tcn.1/norm1/Reshape",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/norm1/Reshape_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/norm1/Reshape_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 115,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/norm1/Reshape_output_0"
+      ]
+    },
+    {
+      "identifier": 23,
+      "onnx_op_type": "Shape",
+      "onnx_op_name": "wa/tcn/tcn.1/norm1/Shape",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/norm1/Shape_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/norm1/Shape_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 116,
+      "producer_op_type": "SHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/norm1/Shape_output_0"
+      ]
+    },
+    {
+      "identifier": 24,
+      "onnx_op_type": "InstanceNormalization",
+      "onnx_op_name": "wa/tcn/tcn.1/norm1/InstanceNormalization",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/norm1/InstanceNormalization_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/norm1/InstanceNormalization_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 126,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/norm1/InstanceNormalization_output_0"
+      ]
+    },
+    {
+      "identifier": 25,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/tcn/tcn.1/norm1/Reshape_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/norm1/Reshape_1_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/norm1/Reshape_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 134,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/norm1/Reshape_1_output_0"
+      ]
+    },
+    {
+      "identifier": 26,
+      "onnx_op_type": "Mul",
+      "onnx_op_name": "wa/tcn/tcn.1/norm1/Mul",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/norm1/Mul_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/norm1/Mul_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 135,
+      "producer_op_type": "MUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/norm1/Mul_output_0"
+      ]
+    },
+    {
+      "identifier": 27,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/tcn/tcn.1/norm1/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/norm1/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/Relu_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 136,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "rewritten",
+      "is_rewritten": true,
+      "rewrite_events": [
+        {
+          "event_index": 15,
+          "kind": "rename_tensor",
+          "from": "wa/tcn/tcn.1/norm1/Add_output_0",
+          "to": "wa/tcn/tcn.1/Relu_output_0"
+        }
+      ],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/norm1/Add_output_0",
+        "wa/tcn/tcn.1/Relu_output_0"
+      ]
+    },
+    {
+      "identifier": 28,
+      "onnx_op_type": "Relu",
+      "onnx_op_name": "wa/tcn/tcn.1/Relu",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/Relu_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/Relu_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 136,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/Relu_output_0"
+      ]
+    },
+    {
+      "identifier": 29,
+      "onnx_op_type": "Conv",
+      "onnx_op_name": "wa/tcn/tcn.1/conv2/conv/Conv",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/conv2/conv/Conv_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/conv2/conv/Conv_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 3,
+      "producer_operator_index": 154,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/conv2/conv/Conv_output_0"
+      ]
+    },
+    {
+      "identifier": 30,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/tcn/tcn.1/norm2/Reshape",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/norm2/Reshape_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/norm2/Reshape_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 158,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/norm2/Reshape_output_0"
+      ]
+    },
+    {
+      "identifier": 31,
+      "onnx_op_type": "Shape",
+      "onnx_op_name": "wa/tcn/tcn.1/norm2/Shape",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/norm2/Shape_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/norm2/Shape_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 159,
+      "producer_op_type": "SHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/norm2/Shape_output_0"
+      ]
+    },
+    {
+      "identifier": 32,
+      "onnx_op_type": "InstanceNormalization",
+      "onnx_op_name": "wa/tcn/tcn.1/norm2/InstanceNormalization",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/norm2/InstanceNormalization_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/norm2/InstanceNormalization_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 169,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/norm2/InstanceNormalization_output_0"
+      ]
+    },
+    {
+      "identifier": 33,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/tcn/tcn.1/norm2/Reshape_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/norm2/Reshape_1_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/norm2/Reshape_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 177,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/norm2/Reshape_1_output_0"
+      ]
+    },
+    {
+      "identifier": 34,
+      "onnx_op_type": "Mul",
+      "onnx_op_name": "wa/tcn/tcn.1/norm2/Mul",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/norm2/Mul_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/norm2/Mul_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 178,
+      "producer_op_type": "MUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/norm2/Mul_output_0"
+      ]
+    },
+    {
+      "identifier": 35,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/tcn/tcn.1/norm2/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/norm2/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/Relu_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 179,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "rewritten",
+      "is_rewritten": true,
+      "rewrite_events": [
+        {
+          "event_index": 17,
+          "kind": "rename_tensor",
+          "from": "wa/tcn/tcn.1/norm2/Add_output_0",
+          "to": "wa/tcn/tcn.1/Relu_1_output_0"
+        }
+      ],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/norm2/Add_output_0",
+        "wa/tcn/tcn.1/Relu_1_output_0"
+      ]
+    },
+    {
+      "identifier": 36,
+      "onnx_op_type": "Relu",
+      "onnx_op_name": "wa/tcn/tcn.1/Relu_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/Relu_1_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/Relu_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 179,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/Relu_1_output_0"
+      ]
+    },
+    {
+      "identifier": 37,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/tcn/tcn.1/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/Relu_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 180,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "rewritten",
+      "is_rewritten": true,
+      "rewrite_events": [
+        {
+          "event_index": 19,
+          "kind": "rename_tensor",
+          "from": "wa/tcn/tcn.1/Add_output_0",
+          "to": "wa/tcn/tcn.1/Relu_2_output_0"
+        }
+      ],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/Add_output_0",
+        "wa/tcn/tcn.1/Relu_2_output_0"
+      ]
+    },
+    {
+      "identifier": 38,
+      "onnx_op_type": "Relu",
+      "onnx_op_name": "wa/tcn/tcn.1/Relu_2",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.1/Relu_2_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.1/Relu_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 180,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.1/Relu_2_output_0"
+      ]
+    },
+    {
+      "identifier": 39,
+      "onnx_op_type": "Conv",
+      "onnx_op_name": "wa/tcn/tcn.2/conv1/conv/Conv",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/conv1/conv/Conv_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/conv1/conv/Conv_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 3,
+      "producer_operator_index": 198,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/conv1/conv/Conv_output_0"
+      ]
+    },
+    {
+      "identifier": 40,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/tcn/tcn.2/norm1/Reshape",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/norm1/Reshape_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/norm1/Reshape_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 202,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/norm1/Reshape_output_0"
+      ]
+    },
+    {
+      "identifier": 41,
+      "onnx_op_type": "Shape",
+      "onnx_op_name": "wa/tcn/tcn.2/norm1/Shape",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/norm1/Shape_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/norm1/Shape_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 203,
+      "producer_op_type": "SHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/norm1/Shape_output_0"
+      ]
+    },
+    {
+      "identifier": 42,
+      "onnx_op_type": "InstanceNormalization",
+      "onnx_op_name": "wa/tcn/tcn.2/norm1/InstanceNormalization",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/norm1/InstanceNormalization_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/norm1/InstanceNormalization_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 213,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/norm1/InstanceNormalization_output_0"
+      ]
+    },
+    {
+      "identifier": 43,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/tcn/tcn.2/norm1/Reshape_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/norm1/Reshape_1_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/norm1/Reshape_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 221,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/norm1/Reshape_1_output_0"
+      ]
+    },
+    {
+      "identifier": 44,
+      "onnx_op_type": "Mul",
+      "onnx_op_name": "wa/tcn/tcn.2/norm1/Mul",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/norm1/Mul_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/norm1/Mul_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 222,
+      "producer_op_type": "MUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/norm1/Mul_output_0"
+      ]
+    },
+    {
+      "identifier": 45,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/tcn/tcn.2/norm1/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/norm1/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/Relu_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 223,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "rewritten",
+      "is_rewritten": true,
+      "rewrite_events": [
+        {
+          "event_index": 21,
+          "kind": "rename_tensor",
+          "from": "wa/tcn/tcn.2/norm1/Add_output_0",
+          "to": "wa/tcn/tcn.2/Relu_output_0"
+        }
+      ],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/norm1/Add_output_0",
+        "wa/tcn/tcn.2/Relu_output_0"
+      ]
+    },
+    {
+      "identifier": 46,
+      "onnx_op_type": "Relu",
+      "onnx_op_name": "wa/tcn/tcn.2/Relu",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/Relu_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/Relu_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 223,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/Relu_output_0"
+      ]
+    },
+    {
+      "identifier": 47,
+      "onnx_op_type": "Conv",
+      "onnx_op_name": "wa/tcn/tcn.2/conv2/conv/Conv",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/conv2/conv/Conv_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/conv2/conv/Conv_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 3,
+      "producer_operator_index": 241,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/conv2/conv/Conv_output_0"
+      ]
+    },
+    {
+      "identifier": 48,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/tcn/tcn.2/norm2/Reshape",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/norm2/Reshape_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/norm2/Reshape_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 245,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/norm2/Reshape_output_0"
+      ]
+    },
+    {
+      "identifier": 49,
+      "onnx_op_type": "Shape",
+      "onnx_op_name": "wa/tcn/tcn.2/norm2/Shape",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/norm2/Shape_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/norm2/Shape_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 246,
+      "producer_op_type": "SHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/norm2/Shape_output_0"
+      ]
+    },
+    {
+      "identifier": 50,
+      "onnx_op_type": "InstanceNormalization",
+      "onnx_op_name": "wa/tcn/tcn.2/norm2/InstanceNormalization",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/norm2/InstanceNormalization_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/norm2/InstanceNormalization_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 256,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/norm2/InstanceNormalization_output_0"
+      ]
+    },
+    {
+      "identifier": 51,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/tcn/tcn.2/norm2/Reshape_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/norm2/Reshape_1_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/norm2/Reshape_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 264,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/norm2/Reshape_1_output_0"
+      ]
+    },
+    {
+      "identifier": 52,
+      "onnx_op_type": "Mul",
+      "onnx_op_name": "wa/tcn/tcn.2/norm2/Mul",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/norm2/Mul_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/norm2/Mul_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 265,
+      "producer_op_type": "MUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/norm2/Mul_output_0"
+      ]
+    },
+    {
+      "identifier": 53,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/tcn/tcn.2/norm2/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/norm2/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/Relu_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 266,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "rewritten",
+      "is_rewritten": true,
+      "rewrite_events": [
+        {
+          "event_index": 23,
+          "kind": "rename_tensor",
+          "from": "wa/tcn/tcn.2/norm2/Add_output_0",
+          "to": "wa/tcn/tcn.2/Relu_1_output_0"
+        }
+      ],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/norm2/Add_output_0",
+        "wa/tcn/tcn.2/Relu_1_output_0"
+      ]
+    },
+    {
+      "identifier": 54,
+      "onnx_op_type": "Relu",
+      "onnx_op_name": "wa/tcn/tcn.2/Relu_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/Relu_1_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/Relu_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 266,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/Relu_1_output_0"
+      ]
+    },
+    {
+      "identifier": 55,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/tcn/tcn.2/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/Relu_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 267,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "rewritten",
+      "is_rewritten": true,
+      "rewrite_events": [
+        {
+          "event_index": 25,
+          "kind": "rename_tensor",
+          "from": "wa/tcn/tcn.2/Add_output_0",
+          "to": "wa/tcn/tcn.2/Relu_2_output_0"
+        }
+      ],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/Add_output_0",
+        "wa/tcn/tcn.2/Relu_2_output_0"
+      ]
+    },
+    {
+      "identifier": 56,
+      "onnx_op_type": "Relu",
+      "onnx_op_name": "wa/tcn/tcn.2/Relu_2",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.2/Relu_2_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.2/Relu_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 267,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.2/Relu_2_output_0"
+      ]
+    },
+    {
+      "identifier": 57,
+      "onnx_op_type": "Conv",
+      "onnx_op_name": "wa/tcn/tcn.3/conv1/conv/Conv",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/conv1/conv/Conv_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/conv1/conv/Conv_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 3,
+      "producer_operator_index": 285,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/conv1/conv/Conv_output_0"
+      ]
+    },
+    {
+      "identifier": 58,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/tcn/tcn.3/norm1/Reshape",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/norm1/Reshape_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/norm1/Reshape_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 289,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/norm1/Reshape_output_0"
+      ]
+    },
+    {
+      "identifier": 59,
+      "onnx_op_type": "Shape",
+      "onnx_op_name": "wa/tcn/tcn.3/norm1/Shape",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/norm1/Shape_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/norm1/Shape_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 290,
+      "producer_op_type": "SHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/norm1/Shape_output_0"
+      ]
+    },
+    {
+      "identifier": 60,
+      "onnx_op_type": "InstanceNormalization",
+      "onnx_op_name": "wa/tcn/tcn.3/norm1/InstanceNormalization",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/norm1/InstanceNormalization_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/norm1/InstanceNormalization_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 300,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/norm1/InstanceNormalization_output_0"
+      ]
+    },
+    {
+      "identifier": 61,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/tcn/tcn.3/norm1/Reshape_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/norm1/Reshape_1_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/norm1/Reshape_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 308,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/norm1/Reshape_1_output_0"
+      ]
+    },
+    {
+      "identifier": 62,
+      "onnx_op_type": "Mul",
+      "onnx_op_name": "wa/tcn/tcn.3/norm1/Mul",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/norm1/Mul_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/norm1/Mul_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 309,
+      "producer_op_type": "MUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/norm1/Mul_output_0"
+      ]
+    },
+    {
+      "identifier": 63,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/tcn/tcn.3/norm1/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/norm1/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/Relu_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 310,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "rewritten",
+      "is_rewritten": true,
+      "rewrite_events": [
+        {
+          "event_index": 27,
+          "kind": "rename_tensor",
+          "from": "wa/tcn/tcn.3/norm1/Add_output_0",
+          "to": "wa/tcn/tcn.3/Relu_output_0"
+        }
+      ],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/norm1/Add_output_0",
+        "wa/tcn/tcn.3/Relu_output_0"
+      ]
+    },
+    {
+      "identifier": 64,
+      "onnx_op_type": "Relu",
+      "onnx_op_name": "wa/tcn/tcn.3/Relu",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/Relu_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/Relu_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 310,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/Relu_output_0"
+      ]
+    },
+    {
+      "identifier": 65,
+      "onnx_op_type": "Conv",
+      "onnx_op_name": "wa/tcn/tcn.3/conv2/conv/Conv",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/conv2/conv/Conv_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/conv2/conv/Conv_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 3,
+      "producer_operator_index": 328,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/conv2/conv/Conv_output_0"
+      ]
+    },
+    {
+      "identifier": 66,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/tcn/tcn.3/norm2/Reshape",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/norm2/Reshape_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/norm2/Reshape_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 332,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/norm2/Reshape_output_0"
+      ]
+    },
+    {
+      "identifier": 67,
+      "onnx_op_type": "Shape",
+      "onnx_op_name": "wa/tcn/tcn.3/norm2/Shape",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/norm2/Shape_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/norm2/Shape_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 333,
+      "producer_op_type": "SHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/norm2/Shape_output_0"
+      ]
+    },
+    {
+      "identifier": 68,
+      "onnx_op_type": "InstanceNormalization",
+      "onnx_op_name": "wa/tcn/tcn.3/norm2/InstanceNormalization",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/norm2/InstanceNormalization_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/norm2/InstanceNormalization_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 343,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/norm2/InstanceNormalization_output_0"
+      ]
+    },
+    {
+      "identifier": 69,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/tcn/tcn.3/norm2/Reshape_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/norm2/Reshape_1_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/norm2/Reshape_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 351,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/norm2/Reshape_1_output_0"
+      ]
+    },
+    {
+      "identifier": 70,
+      "onnx_op_type": "Mul",
+      "onnx_op_name": "wa/tcn/tcn.3/norm2/Mul",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/norm2/Mul_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/norm2/Mul_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 352,
+      "producer_op_type": "MUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/norm2/Mul_output_0"
+      ]
+    },
+    {
+      "identifier": 71,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/tcn/tcn.3/norm2/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/norm2/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/Relu_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 353,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "rewritten",
+      "is_rewritten": true,
+      "rewrite_events": [
+        {
+          "event_index": 29,
+          "kind": "rename_tensor",
+          "from": "wa/tcn/tcn.3/norm2/Add_output_0",
+          "to": "wa/tcn/tcn.3/Relu_1_output_0"
+        }
+      ],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/norm2/Add_output_0",
+        "wa/tcn/tcn.3/Relu_1_output_0"
+      ]
+    },
+    {
+      "identifier": 72,
+      "onnx_op_type": "Relu",
+      "onnx_op_name": "wa/tcn/tcn.3/Relu_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/Relu_1_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/Relu_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 353,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/Relu_1_output_0"
+      ]
+    },
+    {
+      "identifier": 73,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/tcn/tcn.3/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/Relu_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 354,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "rewritten",
+      "is_rewritten": true,
+      "rewrite_events": [
+        {
+          "event_index": 31,
+          "kind": "rename_tensor",
+          "from": "wa/tcn/tcn.3/Add_output_0",
+          "to": "wa/tcn/tcn.3/Relu_2_output_0"
+        }
+      ],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/Add_output_0",
+        "wa/tcn/tcn.3/Relu_2_output_0"
+      ]
+    },
+    {
+      "identifier": 74,
+      "onnx_op_type": "Relu",
+      "onnx_op_name": "wa/tcn/tcn.3/Relu_2",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/tcn/tcn.3/Relu_2_output_0",
+      "resolved_tflite_tensor_name": "wa/tcn/tcn.3/Relu_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 354,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/tcn/tcn.3/Relu_2_output_0"
+      ]
+    },
+    {
+      "identifier": 75,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/Transpose_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/Transpose_1_output_0",
+      "resolved_tflite_tensor_name": "wa/Transpose_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 355,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/Transpose_1_output_0"
+      ]
+    },
+    {
+      "identifier": 76,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/pos/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/pos/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/pos/Add_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 3,
+      "producer_operator_index": 356,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/pos/Add_output_0"
+      ]
+    },
+    {
+      "identifier": 77,
+      "onnx_op_type": "LayerNormalization",
+      "onnx_op_name": "wa/encoder/layers.0/norm1/LayerNormalization",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/norm1/LayerNormalization_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/norm1/LayerNormalization_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 366,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/norm1/LayerNormalization_output_0"
+      ]
+    },
+    {
+      "identifier": 78,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Transpose",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Transpose_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Transpose_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 367,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Transpose_output_0"
+      ]
+    },
+    {
+      "identifier": 79,
+      "onnx_op_type": "MatMul",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/MatMul",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/MatMul_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/MatMul_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 368,
+      "producer_op_type": "BATCH_MATMUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/MatMul_output_0"
+      ]
+    },
+    {
+      "identifier": 80,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Add_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 3,
+      "producer_operator_index": 369,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Add_output_0"
+      ]
+    },
+    {
+      "identifier": 81,
+      "onnx_op_type": "Shape",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Shape_4",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Shape_4_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Shape_4_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 370,
+      "producer_op_type": "SHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Shape_4_output_0"
+      ]
+    },
+    {
+      "identifier": 82,
+      "onnx_op_type": "Slice",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Slice_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Slice_1_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Slice_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 371,
+      "producer_op_type": "SLICE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Slice_1_output_0"
+      ]
+    },
+    {
+      "identifier": 83,
+      "onnx_op_type": "Concat",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Concat_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Concat_1_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Concat_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 372,
+      "producer_op_type": "CONCATENATION",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Concat_1_output_0"
+      ]
+    },
+    {
+      "identifier": 84,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Reshape_2",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Reshape_2_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Reshape_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 380,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Reshape_2_output_0"
+      ]
+    },
+    {
+      "identifier": 85,
+      "onnx_op_type": "Unsqueeze",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Unsqueeze_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Unsqueeze_1_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Unsqueeze_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 385,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Unsqueeze_1_output_0"
+      ]
+    },
+    {
+      "identifier": 86,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Transpose_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Transpose_1_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Transpose_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 386,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Transpose_1_output_0"
+      ]
+    },
+    {
+      "identifier": 87,
+      "onnx_op_type": "Squeeze",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Squeeze_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Squeeze_1_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Squeeze_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 6,
+      "producer_operator_index": 387,
+      "producer_op_type": "SQUEEZE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Squeeze_1_output_0"
+      ]
+    },
+    {
+      "identifier": 88,
+      "onnx_op_type": "Gather",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Gather_3",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Gather_3_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Gather_3_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 391,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Gather_3_output_0"
+      ]
+    },
+    {
+      "identifier": 89,
+      "onnx_op_type": "Gather",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Gather_4",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Gather_4_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Gather_4_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 395,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Gather_4_output_0"
+      ]
+    },
+    {
+      "identifier": 90,
+      "onnx_op_type": "Gather",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Gather_5",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Gather_5_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Gather_5_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 399,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Gather_5_output_0"
+      ]
+    },
+    {
+      "identifier": 91,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Reshape_3",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Reshape_3_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Reshape_3_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 400,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Reshape_3_output_0"
+      ]
+    },
+    {
+      "identifier": 92,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Reshape_4",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Reshape_4_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Reshape_4_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 401,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Reshape_4_output_0"
+      ]
+    },
+    {
+      "identifier": 93,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Reshape_5",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Reshape_5_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Reshape_5_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 402,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Reshape_5_output_0"
+      ]
+    },
+    {
+      "identifier": 94,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Transpose_2",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Transpose_2_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Transpose_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 403,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Transpose_2_output_0"
+      ]
+    },
+    {
+      "identifier": 95,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Transpose_3",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Transpose_3_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Transpose_3_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 404,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Transpose_3_output_0"
+      ]
+    },
+    {
+      "identifier": 96,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Transpose_4",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Transpose_4_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Transpose_4_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 405,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Transpose_4_output_0"
+      ]
+    },
+    {
+      "identifier": 97,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Reshape_6",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Reshape_6_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Reshape_6_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 406,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Reshape_6_output_0"
+      ]
+    },
+    {
+      "identifier": 98,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Reshape_7",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Reshape_7_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Reshape_7_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 407,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Reshape_7_output_0"
+      ]
+    },
+    {
+      "identifier": 99,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Reshape_8",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Reshape_8_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Reshape_8_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 408,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Reshape_8_output_0"
+      ]
+    },
+    {
+      "identifier": 100,
+      "onnx_op_type": "Mul",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Mul_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Mul_1_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Mul_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 409,
+      "producer_op_type": "MUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Mul_1_output_0"
+      ]
+    },
+    {
+      "identifier": 101,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Transpose_5",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Transpose_5_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Transpose_5_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 410,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Transpose_5_output_0"
+      ]
+    },
+    {
+      "identifier": 102,
+      "onnx_op_type": "Mul",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Mul_2",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Mul_2_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Mul_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 411,
+      "producer_op_type": "MUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Mul_2_output_0"
+      ]
+    },
+    {
+      "identifier": 103,
+      "onnx_op_type": "MatMul",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/MatMul_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/MatMul_1_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/MatMul_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 412,
+      "producer_op_type": "BATCH_MATMUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/MatMul_1_output_0"
+      ]
+    },
+    {
+      "identifier": 104,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Add_2",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Add_2_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Add_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 413,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Add_2_output_0"
+      ]
+    },
+    {
+      "identifier": 105,
+      "onnx_op_type": "Softmax",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Softmax",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Softmax_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Softmax_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 414,
+      "producer_op_type": "SOFTMAX",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Softmax_output_0"
+      ]
+    },
+    {
+      "identifier": 106,
+      "onnx_op_type": "MatMul",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/MatMul_2",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/MatMul_2_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/MatMul_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 415,
+      "producer_op_type": "BATCH_MATMUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/MatMul_2_output_0"
+      ]
+    },
+    {
+      "identifier": 107,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Transpose_6",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Transpose_6_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Transpose_6_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 416,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Transpose_6_output_0"
+      ]
+    },
+    {
+      "identifier": 108,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Reshape_9",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Reshape_9_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Reshape_9_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 417,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Reshape_9_output_0"
+      ]
+    },
+    {
+      "identifier": 109,
+      "onnx_op_type": "Gemm",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Gemm",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Gemm_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Gemm_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 418,
+      "producer_op_type": "FULLY_CONNECTED",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Gemm_output_0"
+      ]
+    },
+    {
+      "identifier": 110,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Reshape_10",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Reshape_10_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Reshape_10_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 419,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Reshape_10_output_0"
+      ]
+    },
+    {
+      "identifier": 111,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/encoder/layers.0/self_attn/Transpose_7",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/self_attn/Transpose_7_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/self_attn/Transpose_7_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 420,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/self_attn/Transpose_7_output_0"
+      ]
+    },
+    {
+      "identifier": 112,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/encoder/layers.0/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/Add_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 3,
+      "producer_operator_index": 421,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/Add_output_0"
+      ]
+    },
+    {
+      "identifier": 113,
+      "onnx_op_type": "LayerNormalization",
+      "onnx_op_name": "wa/encoder/layers.0/norm2/LayerNormalization",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/norm2/LayerNormalization_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/norm2/LayerNormalization_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 431,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/norm2/LayerNormalization_output_0"
+      ]
+    },
+    {
+      "identifier": 114,
+      "onnx_op_type": "MatMul",
+      "onnx_op_name": "wa/encoder/layers.0/linear1/MatMul",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/linear1/MatMul_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/linear1/MatMul_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 432,
+      "producer_op_type": "BATCH_MATMUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/linear1/MatMul_output_0"
+      ]
+    },
+    {
+      "identifier": 115,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/encoder/layers.0/linear1/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/linear1/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/linear1/Add_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 433,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/linear1/Add_output_0"
+      ]
+    },
+    {
+      "identifier": 116,
+      "onnx_op_type": "Gelu",
+      "onnx_op_name": "wa/encoder/layers.0/Mul_1_gelu",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/Mul_1_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/Mul_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 434,
+      "producer_op_type": "GELU",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/Mul_1_output_0"
+      ]
+    },
+    {
+      "identifier": 117,
+      "onnx_op_type": "MatMul",
+      "onnx_op_name": "wa/encoder/layers.0/linear2/MatMul",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/linear2/MatMul_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/linear2/MatMul_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 435,
+      "producer_op_type": "BATCH_MATMUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/linear2/MatMul_output_0"
+      ]
+    },
+    {
+      "identifier": 118,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/encoder/layers.0/linear2/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/linear2/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/linear2/Add_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 436,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/linear2/Add_output_0"
+      ]
+    },
+    {
+      "identifier": 119,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/encoder/layers.0/Add_2",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.0/Add_2_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.0/Add_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 3,
+      "producer_operator_index": 437,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.0/Add_2_output_0"
+      ]
+    },
+    {
+      "identifier": 120,
+      "onnx_op_type": "LayerNormalization",
+      "onnx_op_name": "wa/encoder/layers.1/norm1/LayerNormalization",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/norm1/LayerNormalization_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/norm1/LayerNormalization_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 447,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/norm1/LayerNormalization_output_0"
+      ]
+    },
+    {
+      "identifier": 121,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Transpose",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Transpose_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Transpose_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 448,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Transpose_output_0"
+      ]
+    },
+    {
+      "identifier": 122,
+      "onnx_op_type": "MatMul",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/MatMul",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/MatMul_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/MatMul_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 449,
+      "producer_op_type": "BATCH_MATMUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/MatMul_output_0"
+      ]
+    },
+    {
+      "identifier": 123,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Add_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 3,
+      "producer_operator_index": 450,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Add_output_0"
+      ]
+    },
+    {
+      "identifier": 124,
+      "onnx_op_type": "Shape",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Shape_4",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Shape_4_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Shape_4_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 451,
+      "producer_op_type": "SHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Shape_4_output_0"
+      ]
+    },
+    {
+      "identifier": 125,
+      "onnx_op_type": "Slice",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Slice_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Slice_1_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Slice_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 452,
+      "producer_op_type": "SLICE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Slice_1_output_0"
+      ]
+    },
+    {
+      "identifier": 126,
+      "onnx_op_type": "Concat",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Concat_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Concat_1_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Concat_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 453,
+      "producer_op_type": "CONCATENATION",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Concat_1_output_0"
+      ]
+    },
+    {
+      "identifier": 127,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Reshape_2",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Reshape_2_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Reshape_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 461,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Reshape_2_output_0"
+      ]
+    },
+    {
+      "identifier": 128,
+      "onnx_op_type": "Unsqueeze",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Unsqueeze_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Unsqueeze_1_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Unsqueeze_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 466,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Unsqueeze_1_output_0"
+      ]
+    },
+    {
+      "identifier": 129,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Transpose_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Transpose_1_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Transpose_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 467,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Transpose_1_output_0"
+      ]
+    },
+    {
+      "identifier": 130,
+      "onnx_op_type": "Squeeze",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Squeeze_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Squeeze_1_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Squeeze_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 6,
+      "producer_operator_index": 468,
+      "producer_op_type": "SQUEEZE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Squeeze_1_output_0"
+      ]
+    },
+    {
+      "identifier": 131,
+      "onnx_op_type": "Gather",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Gather_3",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Gather_3_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Gather_3_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 472,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Gather_3_output_0"
+      ]
+    },
+    {
+      "identifier": 132,
+      "onnx_op_type": "Gather",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Gather_4",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Gather_4_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Gather_4_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 476,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Gather_4_output_0"
+      ]
+    },
+    {
+      "identifier": 133,
+      "onnx_op_type": "Gather",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Gather_5",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Gather_5_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Gather_5_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 480,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Gather_5_output_0"
+      ]
+    },
+    {
+      "identifier": 134,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Reshape_3",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Reshape_3_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Reshape_3_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 481,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Reshape_3_output_0"
+      ]
+    },
+    {
+      "identifier": 135,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Reshape_4",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Reshape_4_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Reshape_4_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 482,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Reshape_4_output_0"
+      ]
+    },
+    {
+      "identifier": 136,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Reshape_5",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Reshape_5_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Reshape_5_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 483,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Reshape_5_output_0"
+      ]
+    },
+    {
+      "identifier": 137,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Transpose_2",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Transpose_2_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Transpose_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 484,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Transpose_2_output_0"
+      ]
+    },
+    {
+      "identifier": 138,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Transpose_3",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Transpose_3_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Transpose_3_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 485,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Transpose_3_output_0"
+      ]
+    },
+    {
+      "identifier": 139,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Transpose_4",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Transpose_4_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Transpose_4_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 486,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Transpose_4_output_0"
+      ]
+    },
+    {
+      "identifier": 140,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Reshape_6",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Reshape_6_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Reshape_6_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 487,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Reshape_6_output_0"
+      ]
+    },
+    {
+      "identifier": 141,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Reshape_7",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Reshape_7_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Reshape_7_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 488,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Reshape_7_output_0"
+      ]
+    },
+    {
+      "identifier": 142,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Reshape_8",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Reshape_8_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Reshape_8_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 489,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Reshape_8_output_0"
+      ]
+    },
+    {
+      "identifier": 143,
+      "onnx_op_type": "Mul",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Mul_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Mul_1_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Mul_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 490,
+      "producer_op_type": "MUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Mul_1_output_0"
+      ]
+    },
+    {
+      "identifier": 144,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Transpose_5",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Transpose_5_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Transpose_5_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 491,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Transpose_5_output_0"
+      ]
+    },
+    {
+      "identifier": 145,
+      "onnx_op_type": "Mul",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Mul_2",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Mul_2_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Mul_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 492,
+      "producer_op_type": "MUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Mul_2_output_0"
+      ]
+    },
+    {
+      "identifier": 146,
+      "onnx_op_type": "MatMul",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/MatMul_1",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/MatMul_1_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/MatMul_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 493,
+      "producer_op_type": "BATCH_MATMUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/MatMul_1_output_0"
+      ]
+    },
+    {
+      "identifier": 147,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Add_2",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Add_2_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Add_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 494,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Add_2_output_0"
+      ]
+    },
+    {
+      "identifier": 148,
+      "onnx_op_type": "Softmax",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Softmax",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Softmax_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Softmax_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 495,
+      "producer_op_type": "SOFTMAX",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Softmax_output_0"
+      ]
+    },
+    {
+      "identifier": 149,
+      "onnx_op_type": "MatMul",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/MatMul_2",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/MatMul_2_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/MatMul_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 496,
+      "producer_op_type": "BATCH_MATMUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/MatMul_2_output_0"
+      ]
+    },
+    {
+      "identifier": 150,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Transpose_6",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Transpose_6_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Transpose_6_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 497,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Transpose_6_output_0"
+      ]
+    },
+    {
+      "identifier": 151,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Reshape_9",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Reshape_9_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Reshape_9_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 498,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Reshape_9_output_0"
+      ]
+    },
+    {
+      "identifier": 152,
+      "onnx_op_type": "Gemm",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Gemm",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Gemm_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Gemm_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 499,
+      "producer_op_type": "FULLY_CONNECTED",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Gemm_output_0"
+      ]
+    },
+    {
+      "identifier": 153,
+      "onnx_op_type": "Reshape",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Reshape_10",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Reshape_10_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Reshape_10_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 500,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Reshape_10_output_0"
+      ]
+    },
+    {
+      "identifier": 154,
+      "onnx_op_type": "Transpose",
+      "onnx_op_name": "wa/encoder/layers.1/self_attn/Transpose_7",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/self_attn/Transpose_7_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/self_attn/Transpose_7_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 501,
+      "producer_op_type": "TRANSPOSE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/self_attn/Transpose_7_output_0"
+      ]
+    },
+    {
+      "identifier": 155,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/encoder/layers.1/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/Add_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 3,
+      "producer_operator_index": 502,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/Add_output_0"
+      ]
+    },
+    {
+      "identifier": 156,
+      "onnx_op_type": "LayerNormalization",
+      "onnx_op_name": "wa/encoder/layers.1/norm2/LayerNormalization",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/norm2/LayerNormalization_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/norm2/LayerNormalization_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 512,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/norm2/LayerNormalization_output_0"
+      ]
+    },
+    {
+      "identifier": 157,
+      "onnx_op_type": "MatMul",
+      "onnx_op_name": "wa/encoder/layers.1/linear1/MatMul",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/linear1/MatMul_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/linear1/MatMul_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 513,
+      "producer_op_type": "BATCH_MATMUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/linear1/MatMul_output_0"
+      ]
+    },
+    {
+      "identifier": 158,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/encoder/layers.1/linear1/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/linear1/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/linear1/Add_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 514,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/linear1/Add_output_0"
+      ]
+    },
+    {
+      "identifier": 159,
+      "onnx_op_type": "Gelu",
+      "onnx_op_name": "wa/encoder/layers.1/Mul_1_gelu",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/Mul_1_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/Mul_1_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 515,
+      "producer_op_type": "GELU",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/Mul_1_output_0"
+      ]
+    },
+    {
+      "identifier": 160,
+      "onnx_op_type": "MatMul",
+      "onnx_op_name": "wa/encoder/layers.1/linear2/MatMul",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/linear2/MatMul_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/linear2/MatMul_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 516,
+      "producer_op_type": "BATCH_MATMUL",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/linear2/MatMul_output_0"
+      ]
+    },
+    {
+      "identifier": 161,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/encoder/layers.1/linear2/Add",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/linear2/Add_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/linear2/Add_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 517,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/linear2/Add_output_0"
+      ]
+    },
+    {
+      "identifier": 162,
+      "onnx_op_type": "Add",
+      "onnx_op_name": "wa/encoder/layers.1/Add_2",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/layers.1/Add_2_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/layers.1/Add_2_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 2,
+      "producer_operator_index": 518,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/layers.1/Add_2_output_0"
+      ]
+    },
+    {
+      "identifier": 163,
+      "onnx_op_type": "LayerNormalization",
+      "onnx_op_name": "wa/encoder/norm/LayerNormalization",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/encoder/norm/LayerNormalization_output_0",
+      "resolved_tflite_tensor_name": "wa/encoder/norm/LayerNormalization_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 528,
+      "producer_op_type": "ADD",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/encoder/norm/LayerNormalization_output_0"
+      ]
+    },
+    {
+      "identifier": 164,
+      "onnx_op_type": "Gather",
+      "onnx_op_name": "wa/Gather",
+      "onnx_output_index": 0,
+      "onnx_output_name": "wa/Gather_output_0",
+      "resolved_tflite_tensor_name": "wa/Gather_output_0",
+      "exists_in_final_model": true,
+      "is_graph_output": false,
+      "consumer_count": 1,
+      "producer_operator_index": 530,
+      "producer_op_type": "RESHAPE",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "wa/Gather_output_0"
+      ]
+    },
+    {
+      "identifier": 165,
+      "onnx_op_type": "Gemm",
+      "onnx_op_name": "wa/head/head.1/Gemm",
+      "onnx_output_index": 0,
+      "onnx_output_name": "velocity_heading",
+      "resolved_tflite_tensor_name": "velocity_heading",
+      "exists_in_final_model": true,
+      "is_graph_output": true,
+      "consumer_count": 0,
+      "producer_operator_index": 531,
+      "producer_op_type": "FULLY_CONNECTED",
+      "assume_channel_last_layout": false,
+      "status": "direct",
+      "is_rewritten": false,
+      "rewrite_events": [],
+      "rewrite_name_chain": [
+        "velocity_heading"
+      ]
+    }
+  ]
+}
